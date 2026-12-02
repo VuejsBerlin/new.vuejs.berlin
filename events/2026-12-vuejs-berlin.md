@@ -5,6 +5,7 @@ slug: 2026-12-08-vuejs-berlin
 hero: /events/2026-12-vuejs-berlin.png
 hero_alt: People sitting in a barely lit room with laptops, in front of a large window showing the Berlin skyline with the Vuejs Berlin logo.
 openmeet_url: https://platform.openmeet.net/events/vuejs-berlin-113-pajqnr
+luma_url: https://luma.com/64fne75z
 hero_sha256: 380a0c13bb13d7d86ffc4899a698c1d68b85634aa2d8915614dc4465a3e4ffe4
 ---
 
